@@ -89,3 +89,6 @@ Desktop.ini
 
 # Local Streamlit secrets (if used later)
 .streamlit/secrets.toml
+
+# Local AI configuration
+.ai/
